@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Kind Letter</title>
+    <style>
+      body {
+        background: #f5f0ff;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .card {
+        width: 250px;
+        height: 160px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        font-size: 20px;
+      }
+
+      .letter {
+        display: none;
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        max-width: 300px;
+        text-align: center;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Closed card -->
+    <div id="card" class="card">
+      📩 Click to open
+    </div>
+
+    <!-- Open letter -->
+    <div id="letter" class="letter">
+      <h2>HÉ LÔ CON CHÓ 💜</h2>
+      <p>
+        I love you so much.
+        Happy Valentine hehe hoho hihi.
+      </p>
+    </div>
+
+    <script>
+      const card = document.getElementById("card");
+      const letter = document.getElementById("letter");
+
+      card.onclick = () => {
+        card.style.display = "none";
+        letter.style.display = "block";
+      };
+    </script>
+  </body>
+</html>
